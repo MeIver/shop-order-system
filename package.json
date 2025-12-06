@@ -1,0 +1,13 @@
+{
+    "name": "shop-order-system",
+    "version": "1.0.0",
+    "description": "在线商店订单系统 - 代码质量分析示例",
+    "main": "index.js",
+    "scripts": {
+        "start": "ts-node src/index.ts",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "typescript": "^5.0.0"
+    }
+}
